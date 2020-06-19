@@ -113,7 +113,7 @@ from sklearn.model_selection import train_test_split
 import warnings
 warnings.filterwarnings('ignore')
 
-#this will help in displaying the top 5 values from the dataset
+this will help in displaying the top 5 values from the dataset
 df.head()
 print(df.head())
 
@@ -134,7 +134,7 @@ y = df['Type']
 x_train, x_test, y_train, y_test = train_test_split(x, y, test_size=0.2, random_state=4) #to create train and test data
 
 nb.fit(x_train, y_train)#training part of the model
-#Predict testing set
+Predict testing set
 y_pred = nb.predict(x_test)
 
 print(accuracy_score(y_test, y_pred)) #performing the accuracy check for the model
@@ -235,11 +235,11 @@ from sklearn.model_selection import train_test_split
 
 iris = datasets.load_iris()
 
-# to provide labels for x and y axis x - features and y will be labels
+to provide labels for x and y axis x - features and y will be labels
 X = iris.data
 y = iris.target
 
-# splitting  X and Y into train and test data
+splitting  X and Y into train and test data
 X_train, X_test, y_train, y_test = train_test_split(X, y, random_state = 0)
 
 # training a linear SVM classifier
@@ -247,10 +247,10 @@ from sklearn.svm import SVC
 svm_model_linear = SVC(kernel = 'linear', C = 1).fit(X_train, y_train)
 svm_predictions = svm_model_linear.predict(X_test)
 
-# model accuracy for X_test
+model accuracy for X_test
 accuracy = svm_model_linear.score(X_test, y_test)
 
-# the confusion matrix is created for predictions on SVM
+the confusion matrix is created for predictions on SVM
 cm = confusion_matrix(y_test, svm_predictions)
 
 print(accuracy)
