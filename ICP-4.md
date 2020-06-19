@@ -31,7 +31,7 @@ from sklearn.model_selection import cross_val_score, GridSearchCV
 from sklearn.metrics import accuracy_score
 #to load the data from the file
 train_df = pd.read_csv('D:/data lesson 4 glass/Python_Lesson4/train.csv')
-# Displays the first five rows of the dataset
+Displays the first five rows of the dataset
 train_df.head()
 print(train_df.head())
 train_df.isnull().sum()
@@ -39,7 +39,7 @@ print(train_df.isnull().sum())
 import seaborn as sns
 import matplotlib.pyplot as plt
 
-# Plotting data to get the correlation
+Plotting data to get the correlation
 sns.catplot(x ="Sex", hue ="Survived", kind ="count", data = train_df)
 print(sns.catplot(x ="Sex", hue ="Survived", kind ="count", data = train_df))
 
